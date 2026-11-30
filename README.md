@@ -1,3 +1,7 @@
+<p align="center"><img src="white-dragon.svg" width="96" alt="White Dragon"></p>
+
+> **White Dragon edition** of [poloclub/diffusion-explainer](https://github.com/poloclub/diffusion-explainer). Original LICENSE and credits retained.
+
 # Diffusion-Explainer
 
 Diffusion Explainer is an interactive visualization tool designed to help anyone learn how Stable Diffusion transforms text prompts into images.
